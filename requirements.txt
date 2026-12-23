@@ -1,0 +1,4 @@
+numpy==1.26.4
+pandas==2.2.2
+methodtools==0.4.7
+commonroad-io==2024.3

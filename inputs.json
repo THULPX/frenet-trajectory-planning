@@ -1,0 +1,12 @@
+{
+  "project": "C2",
+  "repos": [
+    {
+      "name": "commonroad-reactive-planner",
+      "url": "https://github.com/CommonRoad/commonroad-reactive-planner.git",
+      "commit": "6f2f0d91d4b9370f8e716349833308271365e7d1",
+      "required": true
+    }
+  ],
+  "files": []
+}
