@@ -4,7 +4,7 @@
 
 **720 个场景中，新方法有 7 个场景发生碰撞**。新版有 8 个场景未达到首选余量，改用回退轨迹。无解和碰撞分别统计，回退轨迹也纳入碰撞评估。
 
-[演示文稿](ppt/CV-C2_Frenet.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+[演示文稿](ppt/frenet-trajectory-planning.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
 
 ## 方法
 
